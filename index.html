@@ -1,0 +1,218 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sakthi Dharshana — Portfolio</title>
+  <style>
+    :root{
+      --accent:#0ea5a4;
+      --dark:#0f172a;
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --radius:14px;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg, var(--bg), #ffffff 60%);color:var(--dark);line-height:1.5}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+```
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+nav{display:flex;gap:12px}
+nav a{color:var(--dark);text-decoration:none;padding:8px 12px;border-radius:10px}
+nav a:hover{background:rgba(14,165,164,0.08)}
+
+.hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:20px;align-items:center}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.06);padding:22px}
+
+.headline{font-size:28px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 16px}
+.cta{display:flex;gap:12px}
+.btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+.outline{border:1px solid rgba(15,23,42,0.06);padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--dark);font-weight:600}
+
+.profile-card{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.avatar{width:120px;height:120px;border-radius:16px;background:linear-gradient(135deg,#34d399,#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-size:28px;font-weight:700}
+.small{color:var(--muted);font-size:14px}
+
+section{margin-top:22px}
+h2{margin:0 0 12px;font-size:20px}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skills-list{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(14,165,164,0.08);padding:8px 10px;border-radius:999px;font-weight:600}
+
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.project{padding:16px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#fbfdff);border:1px solid rgba(2,6,23,0.03)}
+.project h3{margin:0 0 8px}
+.project p{margin:0;color:var(--muted);font-size:14px}
+
+footer{margin-top:28px;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#f8fafc);display:flex;justify-content:space-between;align-items:center}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;}
+  .projects{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:520px){
+  header{flex-direction:column;align-items:flex-start}
+  nav{overflow:auto}
+  .grid-3{grid-template-columns:1fr}
+  .profile-card{align-items:flex-start;text-align:left}
+}
+
+/* small utilities */
+.muted{color:var(--muted)}
+.row{display:flex;gap:12px;align-items:center}
+```
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SD</div>
+        <div>
+          <div style="font-weight:700">Sakthi Dharshana V</div>
+          <div class="small muted">Electronics & Communication • Website Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+      </nav>
+    </header>
+
+```
+<main>
+  <section class="hero">
+    <div class="card">
+      <h1 class="headline">Hi — I'm Sakthi dharshana . I build responsive websites &  electronics projects.</h1>
+      <p class="sub">Electronics and Communication engineering student with hands-on experience in front-end web design and interactive embedded projects.</p>
+      <div class="cta">
+        <a class="btn" href="#projects">View projects</a>
+      </div>
+
+      <section id="about" style="margin-top:18px">
+        <h2>About</h2>
+        <p class="muted">Enthusiastic fresher eager to learn and contribute. Strong communication, adaptability and a positive learning attitude. I focus on accessibility, responsive UI and efficient code.</p>
+      </section>
+    </div>
+
+    <aside class="profile-card card">
+      <div class="avatar">SD</div>
+      <div style="font-weight:700">Sakthi Dharshana V</div>
+      <div class="small muted">Electronics & Communication • Website Designer</div>
+      <div style="width:100%;margin-top:6px;background:linear-gradient(90deg,var(--accent),#60a5fa);height:6px;border-radius:8px"></div>
+
+      <div style="width:100%;margin-top:10px;text-align:left">
+        <div style="font-weight:700">Contact</div>
+        <div class="small muted" style="margin-top:6px">Email: <a href="mailto:sakthidharsh2005@gmail.com">sakthidharsh2005@gmail.com</a></div>
+        <div class="small muted">Phone: <a href="tel:+919962461999">+91 99624 61999</a></div>
+        <div class="small muted">LinkedIn: <a href="https://linkedin.com/in/sakthi-dharshana23">linkedin.com/in/sakthi-dharshana23</a></div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="skills" class="card">
+    <h2>Skills</h2>
+    <div style="display:flex;gap:18px;flex-wrap:wrap">
+      <div style="flex:1;min-width:200px">
+        <h3 style="margin:0 0 8px">Programming</h3>
+        <div class="skills-list">
+          <div class="chip">Java</div>
+          <div class="chip">SQL</div>
+        </div>
+      </div>
+      <div style="flex:1;min-width:200px">
+        <h3 style="margin:0 0 8px">Web Designing</h3>
+        <div class="skills-list">
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+          <div class="chip">JavaScript</div>
+          <div class="chip">Responsive Design</div>
+        </div>
+      </div>
+      <div style="flex:1;min-width:200px">
+        <h3 style="margin:0 0 8px">Soft Skills</h3>
+        <div class="skills-list">
+          <div class="chip">Communication</div>
+          <div class="chip">Leadership</div>
+          <div class="chip">Problem Solving</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>ReCAPTCHA — Bot Detection</h3>
+        <p>Implemented a bot protection concept to prevent spam and verify human interactions on forms and pages.</p>
+      </div>
+
+      <div class="project">
+        <h3>Third Eye for the Blind</h3>
+        <p>Sensor-based navigation stick for visually impaired users to aid obstacle detection and safe navigation.</p>
+      </div>
+
+      <div class="project">
+        <h3>Automatic Street Light Sensor</h3>
+        <p>Streetlights that activate on vehicle presence to conserve energy using sensor triggers.</p>
+      </div>
+
+      <div class="project">
+        <h3>Web Design </h3>
+        <p> interactive forms and portfolio</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="card">
+    <h2>Education</h2>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <div><strong>B.E. Electronics & Communication</strong>, Panimalar Engineering College — CGPA: 7.83</div>
+      <div class="small muted">Higher Secondary: 73% (2021–2022)</div>
+      <div class="small muted">Secondary: 71% (2019–2020)</div>
+    </div>
+  </section>
+
+  <section id="internships" class="card">
+    <h2>Internships & Certifications</h2>
+    <div style="display:flex;gap:18px;flex-wrap:wrap">
+      <div style="min-width:220px">
+        <strong>Internships</strong>
+        <div class="small muted">Chennai Port Authority</div>
+        <div class="small muted">DRDO, Avadi</div>
+      </div>
+      <div style="min-width:220px">
+        <strong>Certifications</strong>
+        <div class="small muted">Front End Web Developer — Infosys</div>
+        <div class="small muted">OOPS in Java — Simplilearn</div>
+      </div>
+    </div>
+  </section>
+
+    <div class="row" style="margin-top:8px">
+      <a class="btn" href="mailto:sakthidharsh2005@gmail.com">Email Me</a>
+      <a class="outline" href="tel:+919962461999">Call</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="small muted">© Sakthi Dharshana V — Portfolio</div>
+</footer>
+  </div>
+</body>
+</html>
